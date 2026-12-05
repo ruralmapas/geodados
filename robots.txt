@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ruralmapas.github.io/geodados/sitemap.xml
